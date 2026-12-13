@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "telegram-bot-mcp"
+name = "chitti-telegram-mcp"
 version = "0.1.0"
 description = "Telegram Bot API as an MCP server — no dependencies, stdio transport"
 readme = "README.md"
@@ -11,7 +11,7 @@ license = { text = "MIT" }
 requires-python = ">=3.8"
 
 [project.scripts]
-telegram-bot-mcp = "telegram_mcp_server:main"
+chitti-telegram-mcp = "telegram_mcp_server:main"
 
 [tool.setuptools]
 py-modules = ["telegram_mcp_server"]
