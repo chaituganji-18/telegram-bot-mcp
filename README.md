@@ -1,3 +1,4 @@
+<!-- mcp-name: io.github.chaituganji-18/telegram-bot-mcp -->
 # telegram-bot-mcp
 
 A Telegram Bot API connector as an MCP server — no dependencies, no paid tier, no OAuth app. Point any MCP client at it, give it a bot token from @BotFather, and let an agent check the bot, send messages and photos, and read incoming messages.
@@ -48,7 +49,7 @@ Try `telegram_get_me` first. Then message your bot in Telegram (`/start`), run `
 ## Status
 
 - v0.1.0 — MCP server compiles, answers `initialize` and `tools/list`, and fails cleanly when no token is set.
-- Live Telegram calls are the one step left to verify with a fresh bot token: `telegram_get_me` should return `"ok": true` and your bot's username. See `TESTING.md`.
+- Live Telegram call verified 2026-12-12 in the browser: `https://api.telegram.org/bot<token>/getMe` returned `"ok": true` for bot `chitti_tgram_test_bot` (id 9026864185). See `TESTING.md` — the test URL must end with `/getMe`, otherwise Telegram returns 404.
 
 ## Selling / sharing
 

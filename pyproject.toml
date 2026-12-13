@@ -12,3 +12,6 @@ requires-python = ">=3.8"
 
 [project.scripts]
 telegram-bot-mcp = "telegram_mcp_server:main"
+
+[tool.setuptools]
+py-modules = ["telegram_mcp_server"]
